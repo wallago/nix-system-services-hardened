@@ -1,7 +1,7 @@
 {
   systemd.services."getty@".serviceConfig = {
     NoNewPrivileges = true;
-    ProtectSystem = "stric";
+    ProtectSystem = "strict";
     ProtectControlGroups = true;
     ProtectHome = true;
     ProtectHostname = true;
@@ -13,7 +13,7 @@
     PrivateTmp = true;
     RestrictSUIDSGID = true;
     RestrictRealtime = true;
-    RestrictAddressFamilies = [ 
+    RestrictAddressFamilies = [
       "AF_UNIX"
       "AF_NETLINK"
     ];
